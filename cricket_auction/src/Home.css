@@ -1,0 +1,49 @@
+/* Full-screen background image */
+.home-container {
+  height: 100vh;
+  width: 100%;
+  background-image: url("/public/assets/view-empty-football-stadium.jpg"); /* change your own */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Center card */
+
+/* Title */
+.title {
+  margin-bottom: 20px;
+  color: #222;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Buttons */
+.btn {
+  width: 200px;
+  padding: 12px;
+  margin: 10px 0;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: #0d6efd;
+  border: none;
+  color: white;
+}
+
+.btn-secondary {
+  background-color: #141cb5b3;
+  border: none;
+  color: rgb(114, 197, 19);
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
